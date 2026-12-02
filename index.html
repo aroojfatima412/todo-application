@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2 class="logo">Taskify</h2>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+          <a href="#home" class="active"> Home</a>
+          <a href="#tasks">My Tasks</a>
+          <a href="#completed">Completed</a>
+          <a href="#about">About</a>
+        </nav>
+
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content" id="home">
+        <div class="welcome">
+          <div>
+            <p class="small-heading">WELCOME BACK!</p>
+            <h1>Manage Your Tasks</h1>
+            <p class="description">Make today productive and organized.</p>
+          </div>
+
+          <div class="date-box"> My Day</div>
+        </div>
+
+        <!-- Task Container -->
+        <section class="todo-container" id="tasks">
+          <h2>My Todo List</h2>
+          <p class="section-description">
+            Keep track of everything you need to do.
+          </p>
+
+          <!-- Input -->
+          <div class="task-input">
+            <input
+              type="text"
+              id="todoInput"
+              placeholder="What do you need to do?"
+            />
+            <button id="addBtn">+ Add Task</button>
+          </div>
+
+          <!-- Counters -->
+          <div class="task-info">
+            <div class="info-card">
+              <span>Total Tasks</span>
+              <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="info-card">
+              <span>Completed</span>
+              <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="info-card">
+              <span>Remaining</span>
+              <h2 id="remainingTasks">0</h2>
+            </div>
+          </div>
+
+          <!-- Task Heading -->
+          <div class="list-heading">
+            <h3>Today's Tasks</h3>
+            <span class="task-label">MY LIST</span>
+          </div>
+
+          <!-- Dynamic Tasks -->
+          <ul id="todoList"></ul>
+
+          <p id="emptyMessage">No tasks yet. Add your first task!</p>
+        </section>
+
+        <!-- Right Side Information -->
+        <section class="side-card" id="completed">
+
+          <h2>Stay Focused!</h2>
+
+          <p>
+            Small steps every day lead to big achievements. Complete your tasks
+            and make your day amazing.
+          </p>
+
+          <div class="quote">"Plan your work and work your plan."</div>
+        </section>
+
+        <footer id="about">© 2026 Arooj Fatima -</footer>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
